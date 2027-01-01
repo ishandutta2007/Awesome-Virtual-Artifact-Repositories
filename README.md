@@ -58,67 +58,67 @@ The global artifact management and universal package registry market is estimate
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Gitea (Built-in Package Registry)](https://github.com/go-gitea/gitea)** [![GitHub stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
+- **[Gitea (Built-in Package Registry)](https://github.com/go-gitea/gitea)** [![GitHub_Stars](https://img.shields.io/github/stars/go-gitea/gitea?style=social&color=white)](https://github.com/go-gitea/gitea/stargazers)  
   Lightweight self-hosted Git service featuring an integrated universal package registry supporting 20+ formats including Container, Maven, npm, PyPI, Cargo, and NuGet.
 
-- **[Harbor](https://github.com/goharbor/harbor)** [![GitHub stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
+- **[Harbor](https://github.com/goharbor/harbor)** [![GitHub_Stars](https://img.shields.io/github/stars/goharbor/harbor?style=social&color=white)](https://github.com/goharbor/harbor/stargazers)  
   CNCF graduated open-source trusted cloud-native registry project storing, signing, and scanning OCI artifacts and Docker images with pull-through proxy caching.
 
-- **[Verdaccio](https://github.com/verdaccio/verdaccio)** [![GitHub stars](https://img.shields.io/github/stars/verdaccio/verdaccio?style=social&color=white)](https://github.com/verdaccio/verdaccio/stargazers)  
+- **[Verdaccio](https://github.com/verdaccio/verdaccio)** [![GitHub_Stars](https://img.shields.io/github/stars/verdaccio/verdaccio?style=social&color=white)](https://github.com/verdaccio/verdaccio/stargazers)  
   Lightweight, zero-config open-source private npm proxy registry that seamlessly merges local private packages with upstream public npmjs registries.
 
-- **[CNCF Distribution (Docker Registry)](https://github.com/distribution/distribution)** [![GitHub stars](https://img.shields.io/github/stars/distribution/distribution?style=social&color=white)](https://github.com/distribution/distribution/stargazers)  
+- **[CNCF Distribution (Docker Registry)](https://github.com/distribution/distribution)** [![GitHub_Stars](https://img.shields.io/github/stars/distribution/distribution?style=social&color=white)](https://github.com/distribution/distribution/stargazers)  
   Reference open-source implementation of the OCI Distribution Specification featuring pull-through mirror caching for container images.
 
-- **[GOPROXY (goproxy.io)](https://github.com/goproxyio/goproxy)** [![GitHub stars](https://img.shields.io/github/stars/goproxyio/goproxy?style=social&color=white)](https://github.com/goproxyio/goproxy/stargazers)  
+- **[GOPROXY (goproxy.io)](https://github.com/goproxyio/goproxy)** [![GitHub_Stars](https://img.shields.io/github/stars/goproxyio/goproxy?style=social&color=white)](https://github.com/goproxyio/goproxy/stargazers)  
   Minimalist, production-grade open-source global proxy implementation for Go modules supporting local caching and upstream chaining.
 
-- **[Athens](https://github.com/gomods/athens)** [![GitHub stars](https://img.shields.io/github/stars/gomods/athens?style=social&color=white)](https://github.com/gomods/athens/stargazers)  
+- **[Athens](https://github.com/gomods/athens)** [![GitHub_Stars](https://img.shields.io/github/stars/gomods/athens?style=social&color=white)](https://github.com/gomods/athens/stargazers)  
   Open-source Go module proxy server providing private module hosting, upstream VCS caching, and reproducible Go dependency resolution.
 
-- **[Spegel](https://github.com/spegel-org/spegel)** [![GitHub stars](https://img.shields.io/github/stars/spegel-org/spegel?style=social&color=white)](https://github.com/spegel-org/spegel/stargazers)  
+- **[Spegel](https://github.com/spegel-org/spegel)** [![GitHub_Stars](https://img.shields.io/github/stars/spegel-org/spegel?style=social&color=white)](https://github.com/spegel-org/spegel/stargazers)  
   Stateless cluster-local OCI registry mirror that enables Kubernetes nodes to share cached container image layers peer-to-peer without external storage.
 
-- **[ChartMuseum](https://github.com/helm/chartmuseum)** [![GitHub stars](https://img.shields.io/github/stars/helm/chartmuseum?style=social&color=white)](https://github.com/helm/chartmuseum/stargazers)  
+- **[ChartMuseum](https://github.com/helm/chartmuseum)** [![GitHub_Stars](https://img.shields.io/github/stars/helm/chartmuseum?style=social&color=white)](https://github.com/helm/chartmuseum/stargazers)  
   Open-source Helm Chart Repository server written in Go supporting S3, GCS, Azure, Alibaba, and local filesystem storage backends.
 
-- **[Dragonfly](https://github.com/dragonflyoss/dragonfly)** [![GitHub stars](https://img.shields.io/github/stars/dragonflyoss/dragonfly?style=social&color=white)](https://github.com/dragonflyoss/dragonfly/stargazers)  
+- **[Dragonfly](https://github.com/dragonflyoss/dragonfly)** [![GitHub_Stars](https://img.shields.io/github/stars/dragonflyoss/dragonfly?style=social&color=white)](https://github.com/dragonflyoss/dragonfly/stargazers)  
   CNCF open-source P2P-based image and file distribution system acting as an intelligent, high-throughput pull-through cache for container registries and artifacts.
 
-- **[Zot](https://github.com/project-zot/zot)** [![GitHub stars](https://img.shields.io/github/stars/project-zot/zot?style=social&color=white)](https://github.com/project-zot/zot/stargazers)  
+- **[Zot](https://github.com/project-zot/zot)** [![GitHub_Stars](https://img.shields.io/github/stars/project-zot/zot?style=social&color=white)](https://github.com/project-zot/zot/stargazers)  
   Production-ready, vendor-neutral open-source OCI-native container image and artifact registry built in Go with inline mirror syncing and security scanning.
 
-- **[Aptly](https://github.com/aptly-dev/aptly)** [![GitHub stars](https://img.shields.io/github/stars/aptly-dev/aptly?style=social&color=white)](https://github.com/aptly-dev/aptly/stargazers)  
+- **[Aptly](https://github.com/aptly-dev/aptly)** [![GitHub_Stars](https://img.shields.io/github/stars/aptly-dev/aptly?style=social&color=white)](https://github.com/aptly-dev/aptly/stargazers)  
   Swiss army knife for Debian repository management enabling mirroring of remote repositories, snapshot creation, and merging into unified virtual APT repos.
 
-- **[BaGet](https://github.com/loic-sharma/BaGet)** [![GitHub stars](https://img.shields.io/github/stars/loic-sharma/BaGet?style=social&color=white)](https://github.com/loic-sharma/BaGet/stargazers)  
+- **[BaGet](https://github.com/loic-sharma/BaGet)** [![GitHub_Stars](https://img.shields.io/github/stars/loic-sharma/BaGet?style=social&color=white)](https://github.com/loic-sharma/BaGet/stargazers)  
   Lightweight, cross-platform open-source NuGet V3 server supporting read-through caching of upstream NuGet.org packages.
 
-- **[Sonatype Nexus Repository OSS](https://github.com/sonatype/nexus-public)** [![GitHub stars](https://img.shields.io/github/stars/sonatype/nexus-public?style=social&color=white)](https://github.com/sonatype/nexus-public/stargazers)  
+- **[Sonatype Nexus Repository OSS](https://github.com/sonatype/nexus-public)** [![GitHub_Stars](https://img.shields.io/github/stars/sonatype/nexus-public?style=social&color=white)](https://github.com/sonatype/nexus-public/stargazers)  
   Widely adopted open-source universal repository manager supporting Repository Groups (virtual aggregation), proxy caches, and hosted storage for Maven, npm, PyPI, NuGet, and Docker.
 
-- **[ORAS (OCI Registry As Storage)](https://github.com/oras-project/oras)** [![GitHub stars](https://img.shields.io/github/stars/oras-project/oras?style=social&color=white)](https://github.com/oras-project/oras/stargazers)  
+- **[ORAS (OCI Registry As Storage)](https://github.com/oras-project/oras)** [![GitHub_Stars](https://img.shields.io/github/stars/oras-project/oras?style=social&color=white)](https://github.com/oras-project/oras/stargazers)  
   CNCF project for pushing and pulling generic artifacts, SBOMs, Helm charts, and Wasm modules to any OCI-compliant registry.
 
-- **[Attic (Nix Binary Cache)](https://github.com/zhaofengli/attic)** [![GitHub stars](https://img.shields.io/github/stars/zhaofengli/attic?style=social&color=white)](https://github.com/zhaofengli/attic/stargazers)  
+- **[Attic (Nix Binary Cache)](https://github.com/zhaofengli/attic)** [![GitHub_Stars](https://img.shields.io/github/stars/zhaofengli/attic?style=social&color=white)](https://github.com/zhaofengli/attic/stargazers)  
   Multi-tenant, deduplicated Nix binary artifact cache server supporting global chunk deduplication and S3/local storage.
 
-- **[pypiserver](https://github.com/pypiserver/pypiserver)** [![GitHub stars](https://img.shields.io/github/stars/pypiserver/pypiserver?style=social&color=white)](https://github.com/pypiserver/pypiserver/stargazers)  
+- **[pypiserver](https://github.com/pypiserver/pypiserver)** [![GitHub_Stars](https://img.shields.io/github/stars/pypiserver/pypiserver?style=social&color=white)](https://github.com/pypiserver/pypiserver/stargazers)  
   Minimal, fast open-source PyPI server for hosting private Python wheels and source distributions with fallback redirection to upstream PyPI.
 
-- **[Reposilite](https://github.com/dzikoysk/reposilite)** [![GitHub stars](https://img.shields.io/github/stars/dzikoysk/reposilite?style=social&color=white)](https://github.com/dzikoysk/reposilite/stargazers)  
+- **[Reposilite](https://github.com/dzikoysk/reposilite)** [![GitHub_Stars](https://img.shields.io/github/stars/dzikoysk/reposilite?style=social&color=white)](https://github.com/dzikoysk/reposilite/stargazers)  
   Lightweight, fast, and easy-to-use open-source repository manager for Maven artifacts in the JVM ecosystem supporting proxied remote repositories.
 
-- **[devpi](https://github.com/devpi/devpi)** [![GitHub stars](https://img.shields.io/github/stars/devpi/devpi?style=social&color=white)](https://github.com/devpi/devpi/stargazers)  
+- **[devpi](https://github.com/devpi/devpi)** [![GitHub_Stars](https://img.shields.io/github/stars/devpi/devpi?style=social&color=white)](https://github.com/devpi/devpi/stargazers)  
   Open-source PyPI-compatible server and packaging/testing/release tool featuring index inheritance to create virtual overlays atop public PyPI.
 
-- **[Artipie](https://github.com/artipie/artipie)** [![GitHub stars](https://img.shields.io/github/stars/artipie/artipie?style=social&color=white)](https://github.com/artipie/artipie/stargazers)  
+- **[Artipie](https://github.com/artipie/artipie)** [![GitHub_Stars](https://img.shields.io/github/stars/artipie/artipie?style=social&color=white)](https://github.com/artipie/artipie/stargazers)  
   Open-source binary artifact management tool built on a reactive architecture supporting Maven, npm, Docker, PyPI, Go, RPM, and composite virtual repositories.
 
-- **[Harmonia (Nix Binary Cache)](https://github.com/nix-community/harmonia)** [![GitHub stars](https://img.shields.io/github/stars/nix-community/harmonia?style=social&color=white)](https://github.com/nix-community/harmonia/stargazers)  
+- **[Harmonia (Nix Binary Cache)](https://github.com/nix-community/harmonia)** [![GitHub_Stars](https://img.shields.io/github/stars/nix-community/harmonia?style=social&color=white)](https://github.com/nix-community/harmonia/stargazers)  
   Fast, Rust-based Nix binary cache server serving signed store paths directly from local Nix stores.
 
-- **[Pulp](https://github.com/pulp/pulpcore)** [![GitHub stars](https://img.shields.io/github/stars/pulp/pulpcore?style=social&color=white)](https://github.com/pulp/pulpcore/stargazers)  
+- **[Pulp](https://github.com/pulp/pulpcore)** [![GitHub_Stars](https://img.shields.io/github/stars/pulp/pulpcore?style=social&color=white)](https://github.com/pulp/pulpcore/stargazers)  
   Modular open-source platform for mirroring, managing, version-controlling, and publishing software packages across RPM, Deb, Python, Ansible, Container, and Maven formats.
 
 ### 🧩 Additional Strong Open-Source Options
@@ -126,7 +126,7 @@ The global artifact management and universal package registry market is estimate
 - **[Forgejo](https://forgejo.org)** — Community-governed open-source software forge with built-in multi-format package and OCI container registry hosting.
 - **[GitLab Community Edition (Package & Dependency Proxy)](https://gitlab.com)** — Self-hosted DevSecOps platform featuring integrated package registries and a Dependency Proxy for caching upstream Docker Hub images.
 - **[Reprepro](https://debian.org)** — Tool for managing local Debian/Ubuntu `.deb` package pools and upstream-filtered mirrors.
-- **[Createrepo_c](https://github.com/rpm-software-management/createrepo_c)** [![GitHub stars](https://img.shields.io/github/stars/rpm-software-management/createrepo_c?style=social&color=white)](https://github.com/rpm-software-management/createrepo_c/stargazers) — Fast C-based metadata generation for self-hosted YUM/DNF/RPM repositories.
+- **[Createrepo_c](https://github.com/rpm-software-management/createrepo_c)** [![GitHub_Stars](https://img.shields.io/github/stars/rpm-software-management/createrepo_c?style=social&color=white)](https://github.com/rpm-software-management/createrepo_c/stargazers) — Fast C-based metadata generation for self-hosted YUM/DNF/RPM repositories.
 
 > 🛠️ **Frameworks for building custom systems**: Combine **Harbor** (or **Zot**) with **Sonatype Nexus OSS**, **Verdaccio**, and **Athens** alongside **ORAS** to build a complete, multi-ecosystem open-source virtual artifact repository infrastructure.
 
